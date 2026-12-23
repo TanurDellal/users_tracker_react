@@ -6,7 +6,7 @@ const UserList = ({ userList }) => {
 		<Card>
 			{userList.map(user => (
 				<UserEntry
-					key={userList.indexOf(user)+1}
+					key={user.id}
 					position={userList.indexOf(user)+1}
 					name={user.enteredName}
 					age={user.enteredAge}

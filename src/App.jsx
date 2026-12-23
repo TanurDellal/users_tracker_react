@@ -71,7 +71,7 @@ function App() {
       )}
       <AddUser onSubmit={addUserHandler} />
       {userList.length !== 0 ? <UserList userList={userList}/>
-      : <p style={{'text-align': 'center', 'font-weight': 'bold'}}>Add your first user.</p>}
+      : <p style={{textAlign: 'center', fontWeight: 'bold'}}>Add your first user.</p>}
     </div>
   );
 }
